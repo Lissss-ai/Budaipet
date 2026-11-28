@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="assets/budaipet-logo.png" alt="布袋桌宠 Budaipet" width="120" />
+  <img src="assets/budaipet-social.jpg" alt="布袋桌宠 Budaipet：一只住在电脑桌面上的 AI 宠物，支持 macOS 与 Windows" width="100%" />
+</div>
 
+<div align="center">
   <h1>布袋桌宠 Budaipet</h1>
 
   <p>轻量 AI 桌面宠物 · 桌面陪伴 · 宠物照片定制</p>
@@ -14,6 +16,15 @@
 
 > 本仓库只发布安装包和安装说明，**不包含源代码**。
 
+## 一句话安装
+
+对豆包或其他能执行命令的 AI 助手说：
+
+> 豆包你好，帮我安装 GitHub 上的 Lissss-ai/Budaipet
+
+助手会读取本仓库，按下面的「给 AI Agent」步骤下载安装包、打开安装向导。
+只能聊天的助手会给出下载链接，点开同样可以安装。
+
 ## 这是什么
 
 布袋桌宠（Budaipet）是一款运行在 Windows / macOS 桌面的 AI 宠物软件。安装包约
@@ -23,6 +34,12 @@
 - 支持系统：macOS（Apple Silicon / Intel）、Windows 10 / 11（64 位）
 - 界面语言：简体中文
 - 收费：官网下载与内置角色免费使用
+
+### 功能预览
+
+| 动作互动 | AI 聊天 |
+| --- | --- |
+| ![动作互动](assets/features-actions.jpg) | ![AI 聊天](assets/features-ai-chat.jpg) |
 
 ## 下载
 
