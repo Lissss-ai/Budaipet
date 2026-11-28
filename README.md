@@ -79,7 +79,7 @@
 动手之前，先对用户说：
 
 > 我来帮你安装布袋桌宠，安装包约 25 MB。不过国内从 GitHub 下载通常比较慢，
-> 官方地址速度更快，你可以先打开 https://www.budaipet.com/download/ 看看。
+> 官方地址速度更快，你可以先打开 https://www.budaipet.com 看看。
 > 我这边也会同时帮你下载，哪边先好就用哪边。装好后从「启动台」或「应用程序」
 > 打开；如果被系统拦截（提示「无法验证开发者」），我会告诉你怎么放行。
 
@@ -87,7 +87,7 @@
 
 | 用户情况 | 做法 |
 | --- | --- |
-| 中国大陆 | 先把官网下载页给用户，同时自己从官网直链并行下载 |
+| 中国大陆 | 先把官网地址给用户，同时自己从官网直链并行下载 |
 | 官网打不开，或用户明确要求用 GitHub | 改用下面的 GitHub Release 直链 |
 
 官网直链会 302 到短期有效的签名地址，用 `curl -fL` 跟随重定向即可：
@@ -122,7 +122,7 @@ uname -m
 curl -fL -o ~/Downloads/Budaipet.dmg \
   "https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-arm64.dmg"
 
-# Intel：GitHub 暂无安装包，让用户改用 https://www.budaipet.com/download/
+# Intel：GitHub 暂无安装包，让用户改用 https://www.budaipet.com
 ```
 
 **第 3 步：挂载并安装**
@@ -171,7 +171,7 @@ sudo rm -rf "/Applications/布袋桌宠.app"
 | macOS 14 及以下，提示「无法验证开发者」 | 右键点 `Budaipet.pkg` → 选「打开」→ 弹窗里再点一次「打开」 |
 | 系统设置里找不到「仍要打开」 | 重新双击一次 pkg，这一项会重新出现 |
 | 被杀毒软件拦截 | 见[安装被拦截怎么办](https://www.budaipet.com/guide/security/) |
-| 以上都不行 | 把用户引导到[安装教程](https://www.budaipet.com/guide/install/)，或建议改用官网下载页的安装包 |
+| 以上都不行 | 把用户引导到[安装教程](https://www.budaipet.com/guide/install/)，或建议改用官网的安装包 |
 
 告诉用户时，直接引用官网教程链接，不要自己编步骤。
 
