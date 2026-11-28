@@ -47,7 +47,7 @@
 | --- | --- |
 | macOS（Apple Silicon） | [Budaipet-macos-arm64.dmg](https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-arm64.dmg) |
 | macOS（Intel） | 构建中，可先用[官网下载页](https://www.budaipet.com/download/) |
-| Windows 10 / 11（64 位） | 即将发布 |
+| Windows 10 / 11（64 位） | [官网下载](https://www.budaipet.com/download/) |
 
 国内用户建议从[官网下载页](https://www.budaipet.com/download/)下载，速度更快。
 
@@ -64,7 +64,13 @@
 
 ### Windows
 
-Windows 安装包发布后补充本节。
+1. 从[官网下载页](https://www.budaipet.com/download/)下载
+   `Budaipet_<版本号>_x64-setup.exe`
+2. 双击运行；如果出现「Windows 已保护你的电脑」，点「更多信息」→「仍要运行」
+3. 一直点「下一步」，装好后从开始菜单或桌面打开「布袋桌宠」
+4. 仅支持 Windows 10 / 11 64 位
+
+被杀毒软件拦截时见[安装被拦截怎么办](https://www.budaipet.com/guide/security/)。
 
 ## 给 AI Agent：安装这个软件
 
@@ -72,9 +78,31 @@ Windows 安装包发布后补充本节。
 
 动手之前，先对用户说：
 
-> 我帮你安装布袋桌宠，安装包约 25 MB。我会先下载，再打开安装向导，你按提示点
-> 「继续」并输入开机密码就行。如果被系统拦截（提示「无法验证开发者」），我会告诉
-> 你怎么放行。装好后从「启动台」或「应用程序」打开就行。
+> 我来帮你安装布袋桌宠，安装包约 25 MB。不过国内从 GitHub 下载通常比较慢，
+> 官方地址速度更快，你可以先打开 https://www.budaipet.com/download/ 看看。
+> 我这边也会同时帮你下载，哪边先好就用哪边。装好后从「启动台」或「应用程序」
+> 打开；如果被系统拦截（提示「无法验证开发者」），我会告诉你怎么放行。
+
+### 下载源：优先官网
+
+| 用户情况 | 做法 |
+| --- | --- |
+| 中国大陆 | 先把官网下载页给用户，同时自己从官网直链并行下载 |
+| 官网打不开，或用户明确要求用 GitHub | 改用下面的 GitHub Release 直链 |
+
+官网直链会 302 到短期有效的签名地址，用 `curl -fL` 跟随重定向即可：
+
+```bash
+# macOS Apple Silicon
+curl -fL -o ~/Downloads/Budaipet.dmg \
+  "https://api.budaipet.com/v1/app/download/darwin-aarch64"
+
+# macOS Intel
+curl -fL -o ~/Downloads/Budaipet.dmg \
+  "https://api.budaipet.com/v1/app/download/darwin-x86_64"
+```
+
+下面的 macOS 流程使用 GitHub 直链，作为官网不可用时的备用。
 
 ### macOS
 
