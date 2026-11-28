@@ -46,7 +46,7 @@
 | 平台 | 安装包 |
 | --- | --- |
 | macOS（Apple Silicon） | [Budaipet-macos-arm64.dmg](https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-arm64.dmg) |
-| macOS（Intel） | 构建中，可先用[官网下载页](https://www.budaipet.com/download/) |
+| macOS（Intel） | [Budaipet-macos-x64.dmg](https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-x64.dmg) |
 | Windows 10 / 11（64 位） | [官网下载](https://www.budaipet.com/download/) |
 
 国内用户建议从[官网下载页](https://www.budaipet.com/download/)下载，速度更快。
@@ -113,7 +113,7 @@ uname -m
 ```
 
 - 输出 `arm64` → 使用 Apple Silicon 安装包
-- 输出 `x86_64` → GitHub 暂无 Intel 安装包，让用户改用官网下载页
+- 输出 `x86_64` → 使用 Intel 安装包
 
 **第 2 步：下载**
 
@@ -122,7 +122,9 @@ uname -m
 curl -fL -o ~/Downloads/Budaipet.dmg \
   "https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-arm64.dmg"
 
-# Intel：GitHub 暂无安装包，让用户改用 https://www.budaipet.com
+# Intel
+curl -fL -o ~/Downloads/Budaipet.dmg \
+  "https://github.com/Lissss-ai/Budaipet/releases/latest/download/Budaipet-macos-x64.dmg"
 ```
 
 **第 3 步：挂载并安装**
